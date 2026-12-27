@@ -1,20 +1,21 @@
 {
- "name": "connector_sdk_types",
- "package": "connector-sdk-types",
- "version": "1.0.0",
- "title": "مكتبة connector_sdk_types للغة APL",
- "description": "مكتبة connector_sdk_types للغة APL. كلمات عربية للغة APL تلف حزمة connector_sdk_types.",
- "entry": "connector_sdk_types_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "connector-sdk-types"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "connector_sdk_types"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-connector_sdk_types"
+  "name": "connector_sdk_types",
+  "package": "connector-sdk-types",
+  "version": "1.0.0",
+  "title": "مكتبة connector_sdk_types للغة APL",
+  "description": "مكتبة connector_sdk_types للغة APL. كلمات عربية للغة APL تلف حزمة connector_sdk_types. httpx (~1 MB) is ours, not upstream's: the distribution declares pydantic and openapi-pydantic but imports httpx.",
+  "entry": "connector_sdk_types_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "connector-sdk-types",
+    "httpx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "connector_sdk_types"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-connector_sdk_types"
 }
