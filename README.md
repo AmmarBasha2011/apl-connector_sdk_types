@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة connector_sdk_types للغة APL
 
 مكتبة connector_sdk_types للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `connector_sdk_types`.
